@@ -20,8 +20,8 @@
 <!-- 2. SOBRE MIM -->
 ## Sobre mim
 
-- 🔐 Focado em **Cibersegurança, Redes e Desenvolvimento IA, Linux, Python, DataDog**
-- 🎯 Evoluindo todos os dias, Se protegendo a casa segundo.
+- 🔐 Focado em **Cibersegurança, Redes, Desenvolvimento IA, Linux, Python, DataDog**
+- 🎯 Evoluindo todos os dias, Se protegendo a cada segundo.
 
 ---
 
