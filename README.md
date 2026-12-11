@@ -10,7 +10,6 @@
   <img src="./assets/cyber-terminal.svg" alt="Izael codificado em efeito Matrix" width="100%" />
 </div>
 
-<h1 align="center">IZAEL</h1>
 <!-- Subtítulo Pulsante em Verde Neon -->
 <div align="center">
   <img src="./assets/subtitle-pulse.svg" alt="Cibersegurança | Desenvolvimento | Linux" width="100%"/>
