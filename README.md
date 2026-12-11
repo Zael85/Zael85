@@ -10,7 +10,7 @@
   <img src="./assets/cyber-terminal.svg" alt="Izael codificado em efeito Matrix" width="100%" />
 </div>
 
-<p align="center"><code>01001001 01011010 01000001 01000101 01001100 → IZAEL</code></p>
+<p align="center"><code>01001001 01011010 01000001 01000101 01001100 → code></p>
 
 <h1 align="center">IZAEL</h1>
 <p align="center">🛡️ Cibersegurança | 💻 Desenvolvimento | 🐧 Linux</p>
@@ -24,7 +24,7 @@
 ## Sobre mim
 
 - 🔐 Focado em **Cibersegurança, Redes e Desenvolvimento**
-- 🌱 Estudando **Linux, Python e Pentest Ético**
+- 🌱 Estudando **IA, Linux, Python, DataDog**
 - 🎯 Evoluindo todos os dias com projetos reais
 
 ## Arsenal
