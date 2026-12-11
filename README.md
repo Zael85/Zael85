@@ -1,5 +1,3 @@
-## Olá! Eu sou o Izael R 🖐️
-
 <!-- assets/cyber-terminal.svg -->
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" role="img" aria-label="Terminal Matrix com Izael codificado">
   <title>Izael Codificado</title>
