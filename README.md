@@ -71,4 +71,4 @@
     <img align="center" alt="Scikit-learn" src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/>
   </div>
 
-<img data-importer="snake" src="https://raw.githubusercontent.com/Zael85/Zael85/snake-output/snake.svg" alt="Snake animation" />
+<img data-importer="snake" src="https://raw.githubusercontent.com/Zael85/Zael85/snake-output/snake-dark.svg" alt="Snake animation" />
