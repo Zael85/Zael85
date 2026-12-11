@@ -17,7 +17,7 @@
 
 <!-- Painel de Status Criptografado (Hacker do Bem) -->
 <div align="center">
-  <img src="https://demolab.com..." alt="Typing SVG" />
+  <img src="https://www.demolab.com..." alt="Typing SVG" />
 </div>
 
 <p align="center">
