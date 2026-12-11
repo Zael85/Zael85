@@ -1,4 +1,12 @@
 <!-- README.md -->
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zael85/Zael85/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zael85/Zael85/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Zael85/Zael85/pacman-output/pacman-contribution-graph.svg?game=pacman">
+</picture>
+
+###
+
 <div align="center">
   <img src="./assets/cyber-terminal.svg" alt="Izael codificado em efeito Matrix" width="100%"/>
 </div>
