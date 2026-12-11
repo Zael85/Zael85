@@ -8,7 +8,7 @@
 </div>
 
 <p align="center">
-  <a href="https://github.io">
+  <a href="https://zael85.github.io/Zael85/">
     <img src="https://img.shields.io/badge/ABRIR_TERMINAL_INTERATIVO-00FF88?style=for-the-badge" alt="Abrir terminal interativo"/>
   </a>
 </p>
