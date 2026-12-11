@@ -1,39 +1,67 @@
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zael85/Zael85/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zael85/Zael85/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Zael85/Zael85/pacman-output/pacman-contribution-graph.svg?game=pacman">
-</picture>
-
-###
-
+<!-- 1. IDENTIDADE E BANNER MATRIX NO TOPO -->
 <div align="center">
   <img src="./assets/cyber-terminal.svg" alt="Izael codificado em efeito Matrix" width="100%" />
 </div>
 
-<!-- Subtítulo Pulsante em Verde Neon -->
 <div align="center">
   <img src="./assets/subtitle-pulse.svg" alt="Cibersegurança | Desenvolvimento | Linux" width="100%"/>
 </div>
 
 <p align="center">
-  <a href="https://SEU-USUARIO.github.io/SEU-USUARIO/">
+  <a href="https://github.io">
     <img src="https://img.shields.io/badge/ABRIR_TERMINAL_INTERATIVO-00FF88?style=for-the-badge" alt="Abrir terminal interativo"/>
   </a>
 </p>
 
+<p align="center"><i>"A melhor defesa é conhecimento."</i> 🛡️</p>
+
+---
+
+<!-- 2. SOBRE MIM -->
 ## Sobre mim
 
 - 🔐 Focado em **Cibersegurança, Redes e Desenvolvimento**
 - 🌱 Estudando **IA, Linux, Python, DataDog**
 - 🎯 Evoluindo todos os dias com projetos reais
 
-## Arsenal
+---
+
+<!-- 3. ARSENAL & SKILLS -->
+## Arsenal & Skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
+### Programming Languages
+<div>
+  <img alt="JavaScript" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
+  <img alt="HTML5" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
+  <img alt="CSS3" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
+  <img alt="Python" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
+  <img alt="C" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg">
+</div>
+
+### Tools & Frameworks
+<div>
+  <img alt="VS Code" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg">
+  <img alt="Jupyter" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg">
+  <img alt="Git" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
+  <img alt="Bash" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg">
+</div>
+
+### Libraries
+<div>
+  <img alt="NumPy" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg">
+  <img alt="Pandas" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg">
+  <img alt="Seaborn" height="35" width="40" src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg">
+  <img alt="Scikit-learn" height="35" width="40" src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg">
+</div>
+
+---
+
+<!-- 4. PROJETOS -->
 ## Projetos
 
 - **Scanner de portas em Python** — automação e aprendizado de redes
@@ -42,35 +70,19 @@
 
 ---
 
-<p align="center"><i>"A melhor defesa é conhecimento."</i> 🛡️</p>
+<!-- 5. CONTRIBUIÇÕES ANIMADAS (PAC-MAN + SNAKE) -->
+## Atividade no GitHub
 
-## 🔥 Skills
-<!-- Skills: Programming Languages -->
-  <div style="flex-basis: 48%;">
-    <h3>Programming Languages</h3>
-    <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-    <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-    <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-    <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-    <img align="center" alt="C" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg">
-  </div>
-  
-  <!-- Skills: Tools & Frameworks -->
-  <div style="flex-basis: 48%;">
-    <h3>Tools & Frameworks</h3>
-    <img align="center" alt="VScode" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg">
-    <img align="center" alt="Jupyter" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg">
-    <img align="center" alt="Chris-AWS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
-    <img align="center" alt="Bash" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg">
-  </div>
-  
-  <!-- Skills: Libraries -->
-  <div style="flex-basis: 48%;">
-    <h3>Libraries</h3>
-    <img align="center" alt="Numpy" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg">
-    <img align="center" alt="Pandas" src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/>
-    <img align="center" alt="Seaborn" src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/>
-    <img align="center" alt="Scikit-learn" src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/>
-  </div>
+<div align="center">
+  <picture data-importer="pacman">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zael85/Zael85/pacman-output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zael85/Zael85/pacman-output/pacman-contribution-graph.svg">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Zael85/Zael85/pacman-output/pacman-contribution-graph.svg">
+  </picture>
+</div>
 
-<img data-importer="snake" src="https://raw.githubusercontent.com/Zael85/Zael85/snake-output/snake-dark.svg" alt="Snake animation" />
+<br>
+
+<div align="center">
+  <img data-importer="snake" src="https://raw.githubusercontent.com/Zael85/Zael85/snake-output/snake-dark.svg" alt="Snake animation" />
+</div>
