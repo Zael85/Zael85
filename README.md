@@ -15,11 +15,6 @@
   <img src="./assets/subtitle-pulse.svg" alt="Cibersegurança | Desenvolvimento | Linux" width="100%"/>
 </div>
 
-<!-- Painel de Status Criptografado (Hacker do Bem) -->
-<div align="center">
-  <img src="https://www.demolab.com..." alt="Typing SVG" />
-</div>
-
 <p align="center">
   <a href="https://SEU-USUARIO.github.io/SEU-USUARIO/">
     <img src="https://img.shields.io/badge/ABRIR_TERMINAL_INTERATIVO-00FF88?style=for-the-badge" alt="Abrir terminal interativo"/>
