@@ -7,7 +7,7 @@
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      background-color: #050a07;
+      background-color: #030705;
       color: #00ff88;
       font-family: 'Courier New', Courier, monospace;
       height: 100vh;
@@ -15,15 +15,28 @@
       justify-content: center;
       align-items: center;
       padding: 15px;
+      overflow: hidden;
+    }
+    #matrix-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      opacity: 0.22;
+      pointer-events: none;
     }
     .terminal-window {
+      position: relative;
+      z-index: 1;
       width: 100%;
       max-width: 850px;
       height: 85vh;
-      background-color: #08110c;
+      background-color: rgba(8, 17, 12, 0.94);
       border: 1.5px solid #00ff88;
       border-radius: 8px;
-      box-shadow: 0 0 25px rgba(0, 255, 136, 0.2);
+      box-shadow: 0 0 30px rgba(0, 255, 136, 0.25);
       display: flex;
       flex-direction: column;
       overflow: hidden;
@@ -48,6 +61,32 @@
       overflow-y: auto;
       line-height: 1.6;
       font-size: 15px;
+    }
+    .hero-banner {
+      text-align: center;
+      padding: 16px;
+      margin-bottom: 16px;
+      border: 1px solid rgba(0, 255, 136, 0.35);
+      border-radius: 6px;
+      background: rgba(0, 255, 136, 0.03);
+    }
+    .hero-name {
+      font-size: 32px;
+      font-weight: bold;
+      letter-spacing: 8px;
+      color: #00ff88;
+      margin-bottom: 6px;
+      cursor: crosshair;
+    }
+    .hero-sub {
+      font-size: 16px;
+      font-weight: bold;
+      color: #80ffaa;
+      letter-spacing: 1.5px;
+      cursor: crosshair;
+    }
+    .scramble-target:hover {
+      text-shadow: 0 0 12px #00ff88;
     }
     .output-line { margin-bottom: 8px; white-space: pre-wrap; word-break: break-word; }
     .info { color: #80ffaa; }
@@ -78,6 +117,8 @@
 </head>
 <body>
 
+<canvas id="matrix-bg"></canvas>
+
 <div class="terminal-window" onclick="document.getElementById('cmd-input').focus()">
   <div class="terminal-header">
     <div class="dots">
@@ -90,10 +131,12 @@
   </div>
 
   <div class="terminal-body" id="terminal-body">
-    <div class="output-line info">================================================================</div>
-    <div class="output-line highlight">  IZAEL // CYBERSECURITY & DEVELOPMENT INTERACTIVE SHELL v1.0</div>
-    <div class="output-line info">================================================================</div>
-    <div class="output-line">Conexão segura estabelecida. Digite <span class="highlight">help</span> e pressione ENTER para ver os comandos disponíveis.</div>
+    <div class="hero-banner">
+      <div class="hero-name scramble-target">IZAEL</div>
+      <div class="hero-sub scramble-target">🛡️ Cibersegurança | 💻 Desenvolvimento | 🐧 Linux</div>
+    </div>
+
+    <div class="output-line">Conexão segura estabelecida. Passe o mouse sobre o título acima ou digite <span class="highlight">help</span> e pressione ENTER.</div>
     <br>
 
     <div id="history"></div>
@@ -106,9 +149,75 @@
 </div>
 
 <script>
-  const input = document.getElementById('cmd-input');
-  const historyDiv = document.getElementById('history');
-  const terminalBody = document.getElementById('terminal-body');
+  // EFEITO DE DESFRAGMENTAÇÃO APENAS NO NOME E SUBTÍTULO
+  const chars = "01#@$%&*<>[]{}ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+
+  document.querySelectorAll(".scramble-target").forEach((element) => {
+    element.addEventListener("mouseenter", () => {
+      if (element.dataset.animating === "true") return;
+      element.dataset.animating = "true";
+
+      const originalText = element.innerText;
+      let iteration = 0;
+
+      const interval = setInterval(() => {
+        element.innerText = originalText
+          .split("")
+          .map((letter, index) => {
+            if (letter === " " || letter === "|") return letter;
+            if (index < iteration) return originalText[index];
+            return chars[Math.floor(Math.random() * chars.length)];
+          })
+          .join("");
+
+        if (iteration >= originalText.length) {
+          clearInterval(interval);
+          element.innerText = originalText;
+          element.dataset.animating = "false";
+        }
+
+        iteration += Math.max(0.6, originalText.length / 22);
+      }, 30);
+    });
+  });
+
+  // CHUVA MATRIX NO FUNDO
+  const canvas = document.getElementById("matrix-bg");
+  const ctx = canvas.getContext("2d");
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+
+  const letters = "01IZAEL$#@&";
+  const fontSize = 14;
+  const columns = canvas.width / fontSize;
+  const drops = Array(Math.floor(columns)).fill(1);
+
+  function drawMatrix() {
+    ctx.fillStyle = "rgba(3, 7, 5, 0.08)";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.fillStyle = "#00ff41";
+    ctx.font = fontSize + "px monospace";
+
+    for (let i = 0; i < drops.length; i++) {
+      const text = letters[Math.floor(Math.random() * letters.length)];
+      ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+      if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+        drops[i] = 0;
+      }
+      drops[i]++;
+    }
+  }
+  setInterval(drawMatrix, 45);
+
+  window.addEventListener("resize", () => {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+  });
+
+  // COMANDOS DO TERMINAL
+  const input = document.getElementById("cmd-input");
+  const historyDiv = document.getElementById("history");
+  const terminalBody = document.getElementById("terminal-body");
 
   const commands = {
     help: () => `Comandos disponíveis:
@@ -143,35 +252,35 @@
 [🔒] STATUS: Comunicação criptografada de ponta a ponta.`
   };
 
-  input.addEventListener('keydown', function(e) {
-    if (e.key === 'Enter') {
+  input.addEventListener("keydown", function(e) {
+    if (e.key === "Enter") {
       const rawCmd = input.value.trim();
       const cmd = rawCmd.toLowerCase();
-      input.value = '';
+      input.value = "";
 
-      const echo = document.createElement('div');
-      echo.className = 'output-line cmd-echo';
+      const echo = document.createElement("div");
+      echo.className = "output-line cmd-echo";
       echo.textContent = `root@zael85:~# ${rawCmd}`;
       historyDiv.appendChild(echo);
 
-      if (cmd === '') {
-        // não faz nada
-      } else if (cmd === 'clear') {
-        historyDiv.innerHTML = '';
-      } else if (cmd === 'github') {
-        const msg = document.createElement('div');
-        msg.className = 'output-line info';
-        msg.textContent = 'Redirecionando para https://github.com...';
+      if (cmd === "") {
+        // vazio
+      } else if (cmd === "clear") {
+        historyDiv.innerHTML = "";
+      } else if (cmd === "github") {
+        const msg = document.createElement("div");
+        msg.className = "output-line info";
+        msg.textContent = "Redirecionando para https://github.com...";
         historyDiv.appendChild(msg);
-        setTimeout(() => { window.location.href = 'https://github.com'; }, 800);
+        setTimeout(() => { window.location.href = "https://github.com"; }, 800);
       } else if (commands[cmd]) {
-        const res = document.createElement('div');
-        res.className = 'output-line';
+        const res = document.createElement("div");
+        res.className = "output-line";
         res.innerHTML = commands[cmd]();
         historyDiv.appendChild(res);
       } else {
-        const err = document.createElement('div');
-        err.className = 'output-line warn';
+        const err = document.createElement("div");
+        err.className = "output-line warn";
         err.innerHTML = `Comando não encontrado: '${rawCmd}'. Digite <span class="highlight">help</span> para ver a lista.`;
         historyDiv.appendChild(err);
       }
