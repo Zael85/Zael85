@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IZAEL // Terminal Interativo</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: #050a07;
+      color: #00ff88;
+      font-family: 'Courier New', Courier, monospace;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 15px;
+    }
+    .terminal-window {
+      width: 100%;
+      max-width: 850px;
+      height: 85vh;
+      background-color: #08110c;
+      border: 1.5px solid #00ff88;
+      border-radius: 8px;
+      box-shadow: 0 0 25px rgba(0, 255, 136, 0.2);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .terminal-header {
+      background-color: #0d1f15;
+      padding: 10px 15px;
+      border-bottom: 1px solid #00ff88;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+    }
+    .dots { display: flex; gap: 8px; }
+    .dot { width: 12px; height: 12px; border-radius: 50%; }
+    .red { background: #ff5f56; }
+    .yellow { background: #ffbd2e; }
+    .green { background: #27c93f; }
+    .terminal-body {
+      padding: 20px;
+      flex: 1;
+      overflow-y: auto;
+      line-height: 1.6;
+      font-size: 15px;
+    }
+    .output-line { margin-bottom: 8px; white-space: pre-wrap; word-break: break-word; }
+    .info { color: #80ffaa; }
+    .highlight { color: #ffffff; font-weight: bold; }
+    .warn { color: #ffbd2e; }
+    .cmd-echo { color: #00ff41; }
+    .input-line {
+      display: flex;
+      align-items: center;
+      margin-top: 10px;
+    }
+    .prompt {
+      color: #00ff88;
+      font-weight: bold;
+      margin-right: 10px;
+      white-space: nowrap;
+    }
+    input {
+      background: transparent;
+      border: none;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 15px;
+      flex: 1;
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+
+<div class="terminal-window" onclick="document.getElementById('cmd-input').focus()">
+  <div class="terminal-header">
+    <div class="dots">
+      <span class="dot red"></span>
+      <span class="dot yellow"></span>
+      <span class="dot green"></span>
+    </div>
+    <span>root@zael85:~ (zsh) — AES-256 ENCRYPTED</span>
+    <span>[ONLINE]</span>
+  </div>
+
+  <div class="terminal-body" id="terminal-body">
+    <div class="output-line info">================================================================</div>
+    <div class="output-line highlight">  IZAEL // CYBERSECURITY & DEVELOPMENT INTERACTIVE SHELL v1.0</div>
+    <div class="output-line info">================================================================</div>
+    <div class="output-line">Conexão segura estabelecida. Digite <span class="highlight">help</span> e pressione ENTER para ver os comandos disponíveis.</div>
+    <br>
+
+    <div id="history"></div>
+
+    <div class="input-line">
+      <span class="prompt">root@zael85:~#</span>
+      <input type="text" id="cmd-input" autofocus autocomplete="off" spellcheck="false" />
+    </div>
+  </div>
+</div>
+
+<script>
+  const input = document.getElementById('cmd-input');
+  const historyDiv = document.getElementById('history');
+  const terminalBody = document.getElementById('terminal-body');
+
+  const commands = {
+    help: () => `Comandos disponíveis:
+  <span class="highlight">whoami</span>    - Quem é Izael e qual o foco atual
+  <span class="highlight">skills</span>    - Linguagens, ferramentas e sistemas
+  <span class="highlight">projetos</span>  - Projetos e laboratórios de segurança
+  <span class="highlight">scan</span>      - Simular varredura de segurança no sistema
+  <span class="highlight">crypto</span>    - Verificar status de criptografia da sessão
+  <span class="highlight">github</span>    - Voltar para o perfil no GitHub
+  <span class="highlight">clear</span>     - Limpar a tela do terminal`,
+
+    whoami: () => `[+] USUÁRIO: Izael (Zael85)
+[+] PERFIL:  Cibersegurança | Desenvolvimento | Linux
+[+] FOCO:    Defesa Cibernética, Pentest Ético, IA, Python e DataDog.
+[+] LEMA:    "A melhor defesa é conhecimento."`,
+
+    skills: () => `[+] LINGUAGENS: Python, JavaScript, HTML5, CSS3, C, Bash
+[+] SISTEMAS:   Linux (Kali / Ubuntu), Docker, Git
+[+] DADOS & IA: NumPy, Pandas, Seaborn, Scikit-learn, DataDog`,
+
+    projetos: () => `1. <span class="highlight">Scanner de Portas em Python</span> -> Automação e análise de redes.
+2. <span class="highlight">Laboratório Linux / Kali</span>    -> Ambiente prático de pentest e defesa.
+3. <span class="highlight">Scripts de Defesa</span>           -> Automações para proteção e monitoramento.`,
+
+    scan: () => `<span class="warn">[!] Iniciando varredura rápida de integridade...</span>
+[✓] Firewall ativo e regras verificadas.
+[✓] Nenhuma porta vulnerável exposta.
+[✓] Sistema protegido.`,
+
+    crypto: () => `[🔒] PROTOCOLO: TLS 1.3 | CIFRA: AES-256-GCM
+[🔒] HASH DE INTEGRIDADE: 8f434346648f6b96df89dda901c5176b10a6d839
+[🔒] STATUS: Comunicação criptografada de ponta a ponta.`
+  };
+
+  input.addEventListener('keydown', function(e) {
+    if (e.key === 'Enter') {
+      const rawCmd = input.value.trim();
+      const cmd = rawCmd.toLowerCase();
+      input.value = '';
+
+      const echo = document.createElement('div');
+      echo.className = 'output-line cmd-echo';
+      echo.textContent = `root@zael85:~# ${rawCmd}`;
+      historyDiv.appendChild(echo);
+
+      if (cmd === '') {
+        // não faz nada
+      } else if (cmd === 'clear') {
+        historyDiv.innerHTML = '';
+      } else if (cmd === 'github') {
+        const msg = document.createElement('div');
+        msg.className = 'output-line info';
+        msg.textContent = 'Redirecionando para https://github.com...';
+        historyDiv.appendChild(msg);
+        setTimeout(() => { window.location.href = 'https://github.com'; }, 800);
+      } else if (commands[cmd]) {
+        const res = document.createElement('div');
+        res.className = 'output-line';
+        res.innerHTML = commands[cmd]();
+        historyDiv.appendChild(res);
+      } else {
+        const err = document.createElement('div');
+        err.className = 'output-line warn';
+        err.innerHTML = `Comando não encontrado: '${rawCmd}'. Digite <span class="highlight">help</span> para ver a lista.`;
+        historyDiv.appendChild(err);
+      }
+
+      terminalBody.scrollTop = terminalBody.scrollHeight;
+    }
+  });
+</script>
+
+</body>
+</html>
