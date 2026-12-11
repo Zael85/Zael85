@@ -63,9 +63,10 @@
 <!-- 4. PROJETOS -->
 ## Projetos
 
+- **[Linux File Integrity Monitor (FIM)](https://github.com/Zael85/linux-integrity-monitor)** — monitoramento de integridade de arquivos críticos em Python com hashes SHA-256 e logs JSON
 - **Scanner de portas em Python** — automação e aprendizado de redes
 - **Laboratório Linux / Kali** — ambiente de estudos de segurança
-- **Scripts de defesa** — automações úteis do dia a dia
+
 
 ---
 
