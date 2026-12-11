@@ -11,7 +11,15 @@
 </div>
 
 <h1 align="center">IZAEL</h1>
-<p align="center">🛡️ Cibersegurança | 💻 Desenvolvimento | 🐧 Linux</p>
+<!-- Subtítulo Pulsante em Verde Neon -->
+<div align="center">
+  <img src="./assets/subtitle-pulse.svg" alt="Cibersegurança | Desenvolvimento | Linux" width="100%"/>
+</div>
+
+<!-- Painel de Status Criptografado (Hacker do Bem) -->
+<div align="center">
+  <img src="https://demolab.com..." alt="Typing SVG" />
+</div>
 
 <p align="center">
   <a href="https://SEU-USUARIO.github.io/SEU-USUARIO/">
