@@ -68,3 +68,9 @@ Hoje, meu foco principal é estudar e praticar fundamentos de redes, sistemas op
 <div align="center">
   <img data-importer="snake" src="https://raw.githubusercontent.com/Zael85/Zael85/snake-output/snake-dark.svg" alt="Snake animation" />
 </div>
+
+<div align="center">
+
+![Fuel](https://img.shields.io/badge/Movido_a-Café-6F4E37?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white)
+
+</div>
