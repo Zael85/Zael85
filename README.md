@@ -19,7 +19,7 @@
 
 <!-- 2. SOBRE MIM -->
 ## Sobre mim 
-Sou apaixonado por tecnologia e segurança da informação. Venho me blindando de conhecimento técnico todos os dias para antecipar riscos e saber proteger ambientes corporativos contra ameaças desconhecidas.
+Sou apaixonado por tecnologia e segurança da informação. Venho aprimorando meu conhecimento técnico todos os dias para antecipar riscos e saber proteger ambientes corporativos contra ameaças desconhecidas.
 
 Hoje, meu foco principal é estudar e praticar fundamentos de redes, sistemas operacionais e defesa cibernética. Com muita disciplina, estudo prático diário e vontade de resolver problemas. Meu objetivo profissional é começar na base, aprender com a equipe e me tornar um profissional cada vez mais completo para ajudar a manter a operação protegida contra acessos não autorizados.
 
@@ -64,11 +64,8 @@ Hoje, meu foco principal é estudar e praticar fundamentos de redes, sistemas op
 
 <!-- 4. PROJETOS -->
 ## Projetos
-
-- **[Linux File Integrity Monitor (FIM)](https://github.com/Zael85/linux-integrity-monitor)** — monitoramento de integridade de arquivos críticos em Python com hashes SHA-256 e logs JSON
-- ** [loading]...Scanner de portas em Python** — automação e aprendizado de redes
-- ** [loading]...Laboratório Linux — ambiente de estudos de segurança
-
+- **[Linux File Integrity Monitor (FIM)](https://github.com/Zael85/linux-integrity-monitor)** — Monitoramento de integridade de arquivos críticos em Python com hashes SHA-256 e logs JSON.
+- **[SSH Bruteforce Detector](https://github.com/Zael85/ssh-bruteforce-detector)** — Detector de ataques de força bruta em logs SSH com enriquecimento de IP e resposta automatizada em Python.
 
 ---
 
