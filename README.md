@@ -42,7 +42,6 @@ Hoje, meu foco principal é estudar e praticar fundamentos de redes, sistemas op
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 
 
-
 ---
 
 <!-- 4. PROJETOS -->
