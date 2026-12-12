@@ -20,6 +20,7 @@
 <!-- 2. SOBRE MIM -->
 ## Sobre mim 
 Sou apaixonado por tecnologia e segurança da informação. Venho me blindando de conhecimento técnico todos os dias para antecipar riscos e saber proteger ambientes corporativos contra ameaças desconhecidas.
+
 Hoje, meu foco principal é estudar e praticar fundamentos de redes, sistemas operacionais e defesa cibernética. Com muita disciplina, estudo prático diário e vontade de resolver problemas. Meu objetivo profissional é começar na base, aprender com a equipe e me tornar um profissional cada vez mais completo para ajudar a manter a operação protegida contra acessos não autorizados.
 
 **• 🔐 Focado em Cibersegurança, Redes, Desenvolvimento IA, Linux, Python, JavaScript**
