@@ -13,7 +13,7 @@
   </a>
 </p>
 
-**<p align="center"> <i>"A melhor defesa é conhecimento."</i> </p>**
+**<p align="center"> <i>"A melhor defesa é o conhecimento."</i> </p>**
 
 ---
 
