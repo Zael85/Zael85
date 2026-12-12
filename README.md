@@ -41,17 +41,15 @@ Hoje, meu foco principal é estudar e praticar fundamentos de redes, sistemas op
 <div>
   <img alt="JavaScript" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
   <img alt="HTML5" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img alt="CSS3" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
   <img alt="Python" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img alt="C" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg">
+  
 </div>
 
 ### Tools & Frameworks
 <div>
   <img alt="VS Code" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg">
-  <img alt="Jupyter" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg">
   <img alt="Git" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
-  <img alt="Bash" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg">
+  
 </div>
 
 ### Libraries
@@ -68,8 +66,8 @@ Hoje, meu foco principal é estudar e praticar fundamentos de redes, sistemas op
 ## Projetos
 
 - **[Linux File Integrity Monitor (FIM)](https://github.com/Zael85/linux-integrity-monitor)** — monitoramento de integridade de arquivos críticos em Python com hashes SHA-256 e logs JSON
-- **Scanner de portas em Python** — automação e aprendizado de redes
-- **Laboratório Linux / Kali** — ambiente de estudos de segurança
+- ** [loading]...Scanner de portas em Python** — automação e aprendizado de redes
+- ** [loading]...Laboratório Linux — ambiente de estudos de segurança
 
 
 ---
