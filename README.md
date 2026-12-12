@@ -52,14 +52,6 @@ Hoje, meu foco principal é estudar e praticar fundamentos de redes, sistemas op
   
 </div>
 
-### Libraries
-<div>
-  <img alt="NumPy" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg">
-  <img alt="Pandas" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg">
-  <img alt="Seaborn" height="35" width="40" src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg">
-  <img alt="Scikit-learn" height="35" width="40" src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg">
-</div>
-
 ---
 
 <!-- 4. PROJETOS -->
