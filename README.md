@@ -48,6 +48,8 @@ Hoje, meu foco principal é estudar e praticar fundamentos de redes, sistemas op
 ## Projetos
 - **[Linux File Integrity Monitor (FIM)](https://github.com/Zael85/linux-integrity-monitor)** — Monitoramento de integridade de arquivos críticos em Python com hashes SHA-256 e logs JSON.
 - **[SSH Bruteforce Detector](https://github.com/Zael85/ssh-bruteforce-detector)** — Detector de ataques de força bruta em logs SSH com enriquecimento de IP e resposta automatizada em Python.
+- **[Linux SOAR Engine](https://github.com/Zael85/linux-soar-engine)** — Motor de orquestração e resposta automatizada (SOAR) em Python puro que correlaciona eventos SSH e FIM, bloqueia IPs no UFW e gera relatórios forenses.
+
 
 ---
 
