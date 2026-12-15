@@ -31,17 +31,12 @@ I am passionate about technology and information security, sharpening my technic
 
 </details>
 
-
 ---
 
 <!-- 2. SOBRE MIM -->
 ## Sobre mim 
 Sou apaixonado por tecnologia e segurança da informação. Venho aprimorando meu conhecimento técnico todos os dias para antecipar riscos e saber proteger ambientes corporativos contra ameaças desconhecidas.
 Hoje, meu foco principal é estudar e praticar fundamentos de redes, sistemas operacionais e defesa cibernética. Com muita disciplina, estudo prático diário e vontade de resolver problemas. Meu objetivo profissional é começar na base, aprender com a equipe e me tornar um profissional cada vez mais completo para ajudar a manter a operação protegida contra acessos não autorizados.
-
-I am passionate about technology and information security. I continuously enhance my technical knowledge to anticipate risks and learn how to protect corporate environments against unknown threats.
-
-Currently, my primary focus is studying and practicing the fundamentals of networking, operating systems, and cyber defense—approaching this with great discipline, daily hands-on study, and a strong drive to solve problems. My professional goal is to start from the ground up, learn from the team, and evolve into an increasingly well-rounded professional, helping to keep operations secure against unauthorized access.
 
 **• 🔐 Focado em Cibersegurança, Redes, Desenvolvimento IA, Linux, Python, JavaScript**
 
@@ -61,7 +56,6 @@ Currently, my primary focus is studying and practicing the fundamentals of netwo
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 
-
 ---
 
 <!-- 4. PROJETOS -->
@@ -69,7 +63,6 @@ Currently, my primary focus is studying and practicing the fundamentals of netwo
 - **[Linux File Integrity Monitor (FIM)](https://github.com/Zael85/linux-integrity-monitor)** — Monitoramento de integridade de arquivos críticos em Python com hashes SHA-256 e logs JSON.
 - **[SSH Bruteforce Detector](https://github.com/Zael85/ssh-bruteforce-detector)** — Detector de ataques de força bruta em logs SSH com enriquecimento de IP e resposta automatizada em Python.
 - **[Linux SOAR Engine](https://github.com/Zael85/linux-soar-engine)** — Motor de orquestração e resposta automatizada (SOAR) em Python puro que correlaciona eventos SSH e FIM, bloqueia IPs no UFW e gera relatórios forenses.
-
 
 ---
 
