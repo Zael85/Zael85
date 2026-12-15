@@ -20,11 +20,13 @@
 <!-- 2. SOBRE MIM -->
 ## Sobre mim 
 Sou apaixonado por tecnologia e segurança da informação. Venho aprimorando meu conhecimento técnico todos os dias para antecipar riscos e saber proteger ambientes corporativos contra ameaças desconhecidas.
-
 Hoje, meu foco principal é estudar e praticar fundamentos de redes, sistemas operacionais e defesa cibernética. Com muita disciplina, estudo prático diário e vontade de resolver problemas. Meu objetivo profissional é começar na base, aprender com a equipe e me tornar um profissional cada vez mais completo para ajudar a manter a operação protegida contra acessos não autorizados.
 
-**• 🔐 Focado em Cibersegurança, Redes, Desenvolvimento IA, Linux, Python, JavaScript**
+I am passionate about technology and information security. I continuously enhance my technical knowledge to anticipate risks and learn how to protect corporate environments against unknown threats.
 
+Currently, my primary focus is studying and practicing the fundamentals of networking, operating systems, and cyber defense—approaching this with great discipline, daily hands-on study, and a strong drive to solve problems. My professional goal is to start from the ground up, learn from the team, and evolve into an increasingly well-rounded professional, helping to keep operations secure against unauthorized access.
+
+**• 🔐 Focado em Cibersegurança, Redes, Desenvolvimento IA, Linux, Python, JavaScript**
 **• 🛡️ Evoluindo todos os dias, mantendo a segurança a cada segundo. Eu faço acontecer!**
 
 ---
