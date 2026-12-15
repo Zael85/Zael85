@@ -15,6 +15,23 @@
 
 **<p align="center"> <i>"A melhor defesa é o conhecimento."</i> </p>**
 
+<details>
+<summary>🇺🇸 <b>English Version (Click to expand)</b></summary>
+
+### About Me
+I am passionate about technology and information security, sharpening my technical skills daily to anticipate risks and protect corporate environments. Currently focused on networking, Linux, Python, and Blue Team defense.
+
+- 🔐 Focused on Cybersecurity, Networking, AI Development, Linux, Python, and JavaScript
+- 🛡️ Evolving every day, keeping security active every second!
+
+### Featured Projects
+- **[Linux File Integrity Monitor (FIM)](https://github.com)** — Critical file integrity monitoring in Python using SHA-256 hashes and JSON logs.
+- **[SSH Bruteforce Detector](https://github.com)** — SSH brute-force attack detector with IP enrichment and automated response in Python.
+- **[Linux SOAR Engine](https://github.com)** — Pure Python SOAR engine that correlates SSH and FIM events, blocks IPs via UFW, and generates forensic reports.
+
+</details>
+
+
 ---
 
 <!-- 2. SOBRE MIM -->
