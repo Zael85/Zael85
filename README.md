@@ -27,6 +27,7 @@ I am passionate about technology and information security. I continuously enhanc
 Currently, my primary focus is studying and practicing the fundamentals of networking, operating systems, and cyber defense—approaching this with great discipline, daily hands-on study, and a strong drive to solve problems. My professional goal is to start from the ground up, learn from the team, and evolve into an increasingly well-rounded professional, helping to keep operations secure against unauthorized access.
 
 **• 🔐 Focado em Cibersegurança, Redes, Desenvolvimento IA, Linux, Python, JavaScript**
+
 **• 🛡️ Evoluindo todos os dias, mantendo a segurança a cada segundo. Eu faço acontecer!**
 
 ---
