@@ -45,7 +45,7 @@ Atualmente, dedico meu tempo a desenvolver motores de correlação de logs, moni
 
 ## Projetos em Destaque
 
-* 🛡️ **[AegisCore Defense (XDR/SOAR)](https://github.com/Zael85/aegiscore-defense)** — Suíte híbrida de defesa com painel web em Flask, simulação de ataques ao vivo, isolamento de rede e assistente Copiloto integrado.
+* 🛡️ **[AegisCore Defense (XDR/SOAR)](https://github.com/Zael85/nexguard-xdr)** — Suíte híbrida de defesa com painel web em Flask, simulação de ataques ao vivo, isolamento de rede e assistente Copiloto integrado.
 * ⚙️ **[Linux SOAR Engine](https://github.com/Zael85/linux-soar-engine)** — Motor em Python puro que cruza alertas de SSH e integridade de arquivos, bloqueia IPs maliciosos no UFW automaticamente e gera relatórios forenses.
 * 🔐 **[SSH Bruteforce Detector](https://github.com/Zael85/ssh-bruteforce-detector)** — Monitoramento contínuo de tentativas de invasão via SSH com consulta de reputação de IP e resposta ativa.
 * 📁 **[Linux File Integrity Monitor (FIM)](https://github.com/Zael85/linux-integrity-monitor)** — Vigilância de arquivos críticos do sistema usando hashes SHA-256 e auditoria estruturada em JSON.
