@@ -28,7 +28,7 @@ Currently, I spend my time developing log correlation engines, file integrity mo
 
 ### Featured Projects
 
-* 🛡️ **[NexGuard XDR](EDR/SOAR)(https://github.com/Zael85/nexguard-EDR)** — Hybrid defense suite featuring a Flask web dashboard, live attack simulation, network isolation, and an integrated AI Copilot.
+* 🛡️  **[NexGuard XDR](https://github.com/Zael85/nexguard-EDR)** — Hybrid defense suite featuring a Flask web dashboard, live attack simulation, network isolation, and an integrated AI Copilot.
 * ⚙️ **[Linux SOAR Engine](https://github.com/Zael85/linux-soar-engine)** — Pure Python engine that correlates SSH and file integrity alerts, automatically blocks malicious IPs via UFW, and generates forensic reports.
 * 🔐 **[SSH Bruteforce Detector](https://github.com/Zael85/ssh-bruteforce-detector)** — Continuous monitoring of SSH intrusion attempts with IP reputation lookup and active response.
 * 📁 **[Linux File Integrity Monitor (FIM)](https://github.com/Zael85/linux-integrity-monitor)** — Critical system file surveillance using SHA-256 hashes and structured JSON auditing.
