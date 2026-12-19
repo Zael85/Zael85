@@ -9,8 +9,8 @@
 
 <p align="center">
   <a href="https://zael85.github.io/Zael85/">
-    <img src="https://img.shields.io/badge/ABRIR_TERMINAL_INTERATIVO-00FF88?style=for-the-badge" alt="Abrir terminal interativo"/>
-  </a>
+      <img src="https://img.shields.io/badge/LIVE_SOC_SIMULATOR-TESTAR_AGORA-00f0ff?style=for-the-badge&labelColor=060b14" alt="Live SOC Simulator" />
+</a>
 </p>
 
 **<p align="center"> <i>"A melhor defesa é o conhecimento."</i> </p>**
