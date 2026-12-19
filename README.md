@@ -91,3 +91,6 @@ Atualmente, dedico meu tempo a desenvolver motores de correlação de logs, moni
 ![Fuel](https://img.shields.io/badge/Movido_a-Café-6F4E37?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white)
 
 </div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Zael85/Zael85/main/assets/ai-guardian.svg" alt="AegisCore Blue Team Telemetry" />
+</p>
