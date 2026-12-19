@@ -13,7 +13,9 @@
 </a>
 </p>
 
-**<p align="center"> <i>"A melhor defesa é o conhecimento."</i> </p>**
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Zael85/Zael85/main/assets/soc-telemetry.svg" alt="AegisCore Blue Team Telemetry" />
+</p>
 
 <details>
 <summary>🇺🇸 <b>English Version (Click to expand)</b></summary>
@@ -33,7 +35,6 @@ Currently, I spend my time developing log correlation engines, file integrity mo
 
 </details>
 
-
 ---
 
 <!-- 2. SOBRE MIM -->
@@ -51,9 +52,6 @@ Atualmente, dedico meu tempo a desenvolver motores de correlação de logs, moni
 * 📁 **[Linux File Integrity Monitor (FIM)](https://github.com/Zael85/linux-integrity-monitor)** — Vigilância de arquivos críticos do sistema usando hashes SHA-256 e auditoria estruturada em JSON.
 
 ---
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Zael85/Zael85/main/assets/soc-telemetry.svg" alt="AegisCore Blue Team Telemetry" />
-</p>
 
 <!-- 3. ARSENAL & SKILLS -->
 ## Arsenal & Skills
