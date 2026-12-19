@@ -28,7 +28,7 @@ Currently, I spend my time developing log correlation engines, file integrity mo
 
 ### Featured Projects
 
-* 🛡️ **[AegisCore Defense](https://github.com/Zael85/nexguard-xdr(XDR/SOAR)** — Hybrid defense suite featuring a Flask web dashboard, live attack simulation, network isolation, and an integrated AI Copilot.
+* 🛡️ **[NexGuard XDR](EDR/SOAR)(https://github.com/Zael85/nexguard-EDR)** — Hybrid defense suite featuring a Flask web dashboard, live attack simulation, network isolation, and an integrated AI Copilot.
 * ⚙️ **[Linux SOAR Engine](https://github.com/Zael85/linux-soar-engine)** — Pure Python engine that correlates SSH and file integrity alerts, automatically blocks malicious IPs via UFW, and generates forensic reports.
 * 🔐 **[SSH Bruteforce Detector](https://github.com/Zael85/ssh-bruteforce-detector)** — Continuous monitoring of SSH intrusion attempts with IP reputation lookup and active response.
 * 📁 **[Linux File Integrity Monitor (FIM)](https://github.com/Zael85/linux-integrity-monitor)** — Critical system file surveillance using SHA-256 hashes and structured JSON auditing.
@@ -46,7 +46,7 @@ Atualmente, dedico meu tempo a desenvolver motores de correlação de logs, moni
 
 ## Projetos em Destaque
 
-* 🛡️ **[AegisCore Defense (XDR/SOAR)](https://github.com/Zael85/nexguard-xdr)** — Suíte híbrida de defesa com painel web em Flask, simulação de ataques ao vivo, isolamento de rede e assistente Copiloto integrado.
+* 🛡️ **[NexGuard XDR](EDR/SOAR)](https://github.com/Zael85/nexguard-xdr)** — Suíte híbrida de defesa com painel web em Flask, simulação de ataques ao vivo, isolamento de rede e assistente Copiloto integrado.
 * ⚙️ **[Linux SOAR Engine](https://github.com/Zael85/linux-soar-engine)** — Motor em Python puro que cruza alertas de SSH e integridade de arquivos, bloqueia IPs maliciosos no UFW automaticamente e gera relatórios forenses.
 * 🔐 **[SSH Bruteforce Detector](https://github.com/Zael85/ssh-bruteforce-detector)** — Monitoramento contínuo de tentativas de invasão via SSH com consulta de reputação de IP e resposta ativa.
 * 📁 **[Linux File Integrity Monitor (FIM)](https://github.com/Zael85/linux-integrity-monitor)** — Vigilância de arquivos críticos do sistema usando hashes SHA-256 e auditoria estruturada em JSON.
