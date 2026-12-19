@@ -51,6 +51,9 @@ Atualmente, dedico meu tempo a desenvolver motores de correlação de logs, moni
 * 📁 **[Linux File Integrity Monitor (FIM)](https://github.com/Zael85/linux-integrity-monitor)** — Vigilância de arquivos críticos do sistema usando hashes SHA-256 e auditoria estruturada em JSON.
 
 ---
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Zael85/Zael85/main/assets/soc-telemetry.svg" alt="AegisCore Blue Team Telemetry" />
+</p>
 
 <!-- 3. ARSENAL & SKILLS -->
 ## Arsenal & Skills
@@ -63,14 +66,6 @@ Atualmente, dedico meu tempo a desenvolver motores de correlação de logs, moni
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
-
----
-
-<!-- 4. PROJETOS -->
-## Projetos
-- **[Linux File Integrity Monitor (FIM)](https://github.com/Zael85/linux-integrity-monitor)** — Monitoramento de integridade de arquivos críticos em Python com hashes SHA-256 e logs JSON.
-- **[SSH Bruteforce Detector](https://github.com/Zael85/ssh-bruteforce-detector)** — Detector de ataques de força bruta em logs SSH com enriquecimento de IP e resposta automatizada em Python.
-- **[Linux SOAR Engine](https://github.com/Zael85/linux-soar-engine)** — Motor de orquestração e resposta automatizada (SOAR) em Python puro que correlaciona eventos SSH e FIM, bloqueia IPs no UFW e gera relatórios forenses.
 
 ---
 
