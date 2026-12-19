@@ -19,24 +19,36 @@
 <summary>🇺🇸 <b>English Version (Click to expand)</b></summary>
 
 ### About Me
-I am passionate about technology and information security, sharpening my technical skills daily to anticipate risks and protect corporate environments. Currently focused on networking, Linux, Python, and Blue Team defense.
 
-- 🔐 Focused on Cybersecurity, Networking, AI Development, Linux, Python, and JavaScript
-- 🛡️ Evolving every day, keeping security active every second!
+I am an Information Security enthusiast with a hands-on focus on **Blue Team operations, Linux, and defense automation**. I enjoy understanding how attacks work in practice to build Python tools that detect and block threats in real time.
+
+Currently, I spend my time developing log correlation engines, file integrity monitors, and incident response interfaces (SOAR/XDR). My goal is to work on the front lines of security operations (SOC), contributing with discipline, clean code, and a genuine drive to solve problems.
 
 ### Featured Projects
-- **[Linux File Integrity Monitor (FIM)](https://github.com/Zael85/linux-integrity-monitor)** — Critical file integrity monitoring in Python using SHA-256 hashes and JSON logs.
-- **[SSH Bruteforce Detector](https://github.com/Zael85/ssh-bruteforce-detector)** — SSH brute-force attack detector with IP enrichment and automated response in Python.
-- **[Linux SOAR Engine](https://github.com/Zael85/linux-soar-engine)** — Pure Python SOAR engine that correlates SSH and FIM events, blocks IPs via UFW, and generates forensic reports.
+
+* 🛡️ **AegisCore Defense (XDR/SOAR)** — Hybrid defense suite featuring a Flask web dashboard, live attack simulation, network isolation, and an integrated AI Copilot.
+* ⚙️ **[Linux SOAR Engine](https://github.com/Zael85/linux-soar-engine)** — Pure Python engine that correlates SSH and file integrity alerts, automatically blocks malicious IPs via UFW, and generates forensic reports.
+* 🔐 **[SSH Bruteforce Detector](https://github.com/Zael85/ssh-bruteforce-detector)** — Continuous monitoring of SSH intrusion attempts with IP reputation lookup and active response.
+* 📁 **[Linux File Integrity Monitor (FIM)](https://github.com/Zael85/linux-integrity-monitor)** — Critical system file surveillance using SHA-256 hashes and structured JSON auditing.
 
 </details>
+
 
 ---
 
 <!-- 2. SOBRE MIM -->
 ## Sobre mim 
-Sou apaixonado por tecnologia e segurança da informação. Venho aprimorando meu conhecimento técnico todos os dias para antecipar riscos e saber proteger ambientes corporativos contra ameaças desconhecidas.
-Hoje, meu foco principal é estudar e praticar fundamentos de redes, sistemas operacionais e defesa cibernética. Com muita disciplina, estudo prático diário e vontade de resolver problemas. Meu objetivo profissional é começar na base, aprender com a equipe e me tornar um profissional cada vez mais completo para ajudar a manter a operação protegida contra acessos não autorizados.
+
+Sou entusiasta de Segurança da Informação com foco prático em **Blue Team, Linux e automação de defesa**. Gosto de entender como os ataques acontecem na prática para construir ferramentas em Python que detectam e bloqueiam ameaças em tempo real.
+
+Atualmente, dedico meu tempo a desenvolver motores de correlação de logs, monitoramento de integridade e interfaces de resposta a incidentes (SOAR/XDR). Meu objetivo é atuar na linha de frente de operações de segurança (SOC), contribuindo com disciplina, código limpo e vontade real de resolver problemas.
+
+## Projetos em Destaque
+
+* 🛡️ **[AegisCore Defense (XDR/SOAR)](https://github.com/Zael85/aegiscore-defense)** — Suíte híbrida de defesa com painel web em Flask, simulação de ataques ao vivo, isolamento de rede e assistente Copiloto integrado.
+* ⚙️ **[Linux SOAR Engine](https://github.com/Zael85/linux-soar-engine)** — Motor em Python puro que cruza alertas de SSH e integridade de arquivos, bloqueia IPs maliciosos no UFW automaticamente e gera relatórios forenses.
+* 🔐 **[SSH Bruteforce Detector](https://github.com/Zael85/ssh-bruteforce-detector)** — Monitoramento contínuo de tentativas de invasão via SSH com consulta de reputação de IP e resposta ativa.
+* 📁 **[Linux File Integrity Monitor (FIM)](https://github.com/Zael85/linux-integrity-monitor)** — Vigilância de arquivos críticos do sistema usando hashes SHA-256 e auditoria estruturada em JSON.
 
 - 🔐 Focado em Cibersegurança, Redes, Desenvolvimento IA, Linux, Python, JavaScript
 - 🛡️ Evoluindo todos os dias, mantendo a segurança a cada segundo. Eu faço acontecer!
