@@ -1,294 +1,233 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>IZAEL // Terminal Interativo</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AegisCore // Live Blue Team Simulator — Zael85</title>
   <style>
+    :root {
+      --bg: radial-gradient(circle at 15% 15%, #0d1b2a 0%, #05080f 60%, #020408 100%);
+      --glass: rgba(13, 22, 38, 0.62);
+      --border: rgba(0, 240, 255, 0.22);
+      --cyan: #00f0ff;
+      --green: #00e676;
+      --red: #ff3b5c;
+      --yellow: #ffbe0b;
+      --text: #e6f1ff;
+      --muted: #8892b0;
+    }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      background-color: #030705;
-      color: #00ff88;
-      font-family: 'Courier New', Courier, monospace;
-      height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      padding: 15px;
-      overflow: hidden;
-    }
-    #matrix-bg {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      z-index: 0;
-      opacity: 0.22;
-      pointer-events: none;
-    }
-    .terminal-window {
-      position: relative;
-      z-index: 1;
-      width: 100%;
-      max-width: 850px;
-      height: 85vh;
-      background-color: rgba(8, 17, 12, 0.94);
-      border: 1.5px solid #00ff88;
-      border-radius: 8px;
-      box-shadow: 0 0 30px rgba(0, 255, 136, 0.25);
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      min-height: 100vh;
+      padding: 28px 18px;
       display: flex;
       flex-direction: column;
-      overflow: hidden;
+      align-items: center;
     }
-    .terminal-header {
-      background-color: #0d1f15;
-      padding: 10px 15px;
-      border-bottom: 1px solid #00ff88;
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image: linear-gradient(rgba(0, 240, 255, 0.03) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(0, 240, 255, 0.03) 1px, transparent 1px);
+      background-size: 32px 32px;
+      pointer-events: none;
+      z-index: -1;
+    }
+    .container { width: 100%; max-width: 960px; }
+    .glass {
+      background: var(--glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: 0 10px 35px rgba(0, 0, 0, 0.65);
+    }
+    header {
+      padding: 22px 26px;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 13px;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 20px;
     }
-    .dots { display: flex; gap: 8px; }
-    .dot { width: 12px; height: 12px; border-radius: 50%; }
-    .red { background: #ff5f56; }
-    .yellow { background: #ffbd2e; }
-    .green { background: #27c93f; }
-    .terminal-body {
-      padding: 20px;
-      flex: 1;
+    .title h1 { font-size: 1.35rem; color: var(--cyan); letter-spacing: 1px; font-family: monospace; }
+    .title p { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+    .status-pill {
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-family: monospace;
+      font-size: 0.85rem;
+      font-weight: bold;
+      background: rgba(0, 230, 118, 0.12);
+      border: 1px solid var(--green);
+      color: var(--green);
+    }
+    .grid { display: grid; grid-template-columns: 1fr 1.6fr; gap: 18px; }
+    @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
+    .panel { padding: 20px; }
+    .panel h2 {
+      font-size: 0.95rem;
+      font-family: monospace;
+      color: var(--cyan);
+      margin-bottom: 14px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .btn {
+      width: 100%;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      border-radius: 9px;
+      font-family: monospace;
+      font-weight: bold;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      text-align: left;
+    }
+    .btn-ssh {
+      background: rgba(255, 59, 92, 0.14);
+      border: 1px solid var(--red);
+      color: #ff8fa3;
+    }
+    .btn-ssh:hover { background: rgba(255, 59, 92, 0.26); transform: translateY(-1px); }
+    .btn-fim {
+      background: rgba(255, 190, 11, 0.14);
+      border: 1px solid var(--yellow);
+      color: #ffe082;
+    }
+    .btn-fim:hover { background: rgba(255, 190, 11, 0.26); transform: translateY(-1px); }
+    .btn-reset {
+      background: rgba(0, 240, 255, 0.1);
+      border: 1px solid var(--cyan);
+      color: var(--cyan);
+    }
+    .btn-reset:hover { background: rgba(0, 240, 255, 0.22); }
+    .terminal {
+      background: rgba(3, 6, 12, 0.85);
+      border: 1px solid rgba(0, 240, 255, 0.16);
+      border-radius: 10px;
+      padding: 14px;
+      height: 290px;
       overflow-y: auto;
-      line-height: 1.6;
-      font-size: 15px;
+      font-family: 'Consolas', 'Fira Code', monospace;
+      font-size: 0.84rem;
+      line-height: 1.55;
     }
-    .hero-banner {
+    .log-line { margin-bottom: 6px; }
+    .c-cyan { color: var(--cyan); }
+    .c-green { color: var(--green); }
+    .c-red { color: var(--red); }
+    .c-yellow { color: var(--yellow); }
+    .footer-links {
+      margin-top: 20px;
       text-align: center;
-      padding: 16px;
-      margin-bottom: 16px;
-      border: 1px solid rgba(0, 255, 136, 0.35);
-      border-radius: 6px;
-      background: rgba(0, 255, 136, 0.03);
+      font-size: 0.88rem;
+      color: var(--muted);
     }
-    .hero-name {
-      font-size: 32px;
-      font-weight: bold;
-      letter-spacing: 8px;
-      color: #00ff88;
-      margin-bottom: 6px;
-      cursor: crosshair;
-    }
-    .hero-sub {
-      font-size: 16px;
-      font-weight: bold;
-      color: #80ffaa;
-      letter-spacing: 1.5px;
-      cursor: crosshair;
-    }
-    .scramble-target:hover {
-      text-shadow: 0 0 12px #00ff88;
-    }
-    .output-line { margin-bottom: 8px; white-space: pre-wrap; word-break: break-word; }
-    .info { color: #80ffaa; }
-    .highlight { color: #ffffff; font-weight: bold; }
-    .warn { color: #ffbd2e; }
-    .cmd-echo { color: #00ff41; }
-    .input-line {
-      display: flex;
-      align-items: center;
-      margin-top: 10px;
-    }
-    .prompt {
-      color: #00ff88;
-      font-weight: bold;
-      margin-right: 10px;
-      white-space: nowrap;
-    }
-    input {
-      background: transparent;
-      border: none;
-      color: #ffffff;
-      font-family: inherit;
-      font-size: 15px;
-      flex: 1;
-      outline: none;
-    }
+    .footer-links a { color: var(--cyan); text-decoration: none; font-weight: bold; }
   </style>
 </head>
 <body>
+  <div class="container">
+    <header class="glass">
+      <div class="title">
+        <h1>[ AEGISCORE // LIVE SOC SANDBOX ]</h1>
+        <p>Simulador interativo de detecção & resposta automatizada — Desenvolvido por Zael85</p>
+      </div>
+      <div id="statusBadge" class="status-pill">● SYSTEM ARMED</div>
+    </header>
 
-<canvas id="matrix-bg"></canvas>
+    <div class="grid">
+      <div class="glass panel">
+        <h2>⚡ Gatilhos de Simulação</h2>
+        <button class="btn btn-ssh" onclick="simularSSH()">🚨 Simular Brute-Force SSH</button>
+        <button class="btn btn-fim" onclick="simularFIM()">📁 Simular Alteração /etc/passwd</button>
+        <button class="btn btn-reset" onclick="limparTerminal()">🔄 Restaurar Perímetro</button>
+        <p style="color: var(--muted); font-size: 0.82rem; margin-top: 12px; line-height: 1.45;">
+          Clique nos botões acima para observar como os motores Python FIM, SSH Sentinel e SOAR Engine correlacionam eventos e isolam ameaças em tempo real.
+        </p>
+      </div>
 
-<div class="terminal-window" onclick="document.getElementById('cmd-input').focus()">
-  <div class="terminal-header">
-    <div class="dots">
-      <span class="dot red"></span>
-      <span class="dot yellow"></span>
-      <span class="dot green"></span>
+      <div class="glass panel">
+        <h2>📟 Telemetria & Resposta SOAR</h2>
+        <div id="terminal" class="terminal">
+          <div class="log-line c-cyan">[BOOT] AegisCore Defense Engine v2.4 inicializado...</div>
+          <div class="log-line c-green">[OK] FIM-SHA256 monitorando /etc/passwd e /etc/shadow</div>
+          <div class="log-line c-green">[OK] SSH-Sentinel escutando /var/log/auth.log</div>
+          <div class="log-line" style="color: var(--muted);">Aguardando eventos ou simulação manual...</div>
+        </div>
+      </div>
     </div>
-    <span>root@zael85:~ (zsh) — AES-256 ENCRYPTED</span>
-    <span>[ONLINE]</span>
+
+    <div class="footer-links">
+      Voltar para o portfólio no GitHub: <a href="https://github.com/Zael85">github.com/Zael85</a>
+    </div>
   </div>
 
-  <div class="terminal-body" id="terminal-body">
-    <div class="hero-banner">
-      <div class="hero-name scramble-target">IZAEL</div>
-      <div class="hero-sub scramble-target">🛡️ Cibersegurança | 💻 Desenvolvimento | 🐧 Linux</div>
-    </div>
+  <script>
+    const term = document.getElementById('terminal');
+    const badge = document.getElementById('statusBadge');
 
-    <div class="output-line">Conexão segura estabelecida. Passe o mouse sobre o título acima ou digite <span class="highlight">help</span> e pressione ENTER.</div>
-    <br>
-
-    <div id="history"></div>
-
-    <div class="input-line">
-      <span class="prompt">root@zael85:~#</span>
-      <input type="text" id="cmd-input" autofocus autocomplete="off" spellcheck="false" />
-    </div>
-  </div>
-</div>
-
-<script>
-  // EFEITO DE DESFRAGMENTAÇÃO APENAS NO NOME E SUBTÍTULO
-  const chars = "01#@$%&*<>[]{}ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-
-  document.querySelectorAll(".scramble-target").forEach((element) => {
-    element.addEventListener("mouseenter", () => {
-      if (element.dataset.animating === "true") return;
-      element.dataset.animating = "true";
-
-      const originalText = element.innerText;
-      let iteration = 0;
-
-      const interval = setInterval(() => {
-        element.innerText = originalText
-          .split("")
-          .map((letter, index) => {
-            if (letter === " " || letter === "|") return letter;
-            if (index < iteration) return originalText[index];
-            return chars[Math.floor(Math.random() * chars.length)];
-          })
-          .join("");
-
-        if (iteration >= originalText.length) {
-          clearInterval(interval);
-          element.innerText = originalText;
-          element.dataset.animating = "false";
-        }
-
-        iteration += Math.max(0.6, originalText.length / 22);
-      }, 30);
-    });
-  });
-
-  // CHUVA MATRIX NO FUNDO
-  const canvas = document.getElementById("matrix-bg");
-  const ctx = canvas.getContext("2d");
-  canvas.width = window.innerWidth;
-  canvas.height = window.innerHeight;
-
-  const letters = "01IZAEL$#@&";
-  const fontSize = 14;
-  const columns = canvas.width / fontSize;
-  const drops = Array(Math.floor(columns)).fill(1);
-
-  function drawMatrix() {
-    ctx.fillStyle = "rgba(3, 7, 5, 0.08)";
-    ctx.fillRect(0, 0, canvas.width, canvas.height);
-    ctx.fillStyle = "#00ff41";
-    ctx.font = fontSize + "px monospace";
-
-    for (let i = 0; i < drops.length; i++) {
-      const text = letters[Math.floor(Math.random() * letters.length)];
-      ctx.fillText(text, i * fontSize, drops[i] * fontSize);
-      if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
-        drops[i] = 0;
-      }
-      drops[i]++;
+    function log(msg, cls = '') {
+      const div = document.createElement('div');
+      div.className = 'log-line ' + cls;
+      const now = new Date().toLocaleTimeString();
+      div.textContent = `[${now}] ${msg}`;
+      term.appendChild(div);
+      term.scrollTop = term.scrollHeight;
     }
-  }
-  setInterval(drawMatrix, 45);
 
-  window.addEventListener("resize", () => {
-    canvas.width = window.innerWidth;
-    canvas.height = window.innerHeight;
-  });
+    function simularSSH() {
+      const ip = `185.220.101.${Math.floor(Math.random() * 200 + 10)}`;
+      badge.textContent = '⚠ INTRUSION DETECTED';
+      badge.style.color = '#ff3b5c';
+      badge.style.borderColor = '#ff3b5c';
+      badge.style.background = 'rgba(255, 59, 92, 0.15)';
 
-  // COMANDOS DO TERMINAL
-  const input = document.getElementById("cmd-input");
-  const historyDiv = document.getElementById("history");
-  const terminalBody = document.getElementById("terminal-body");
-
-  const commands = {
-    help: () => `Comandos disponíveis:
-  <span class="highlight">whoami</span>    - Quem é Izael e qual o foco atual
-  <span class="highlight">skills</span>    - Linguagens, ferramentas e sistemas
-  <span class="highlight">projetos</span>  - Projetos e laboratórios de segurança
-  <span class="highlight">scan</span>      - Simular varredura de segurança no sistema
-  <span class="highlight">crypto</span>    - Verificar status de criptografia da sessão
-  <span class="highlight">github</span>    - Voltar para o perfil no GitHub
-  <span class="highlight">clear</span>     - Limpar a tela do terminal`,
-
-    whoami: () => `[+] USUÁRIO: Izael (Zael85)
-[+] PERFIL:  Cibersegurança | Desenvolvimento | Linux
-[+] FOCO:    Defesa Cibernética, Pentest Ético, IA, Python e DataDog.
-[+] LEMA:    "A melhor defesa é conhecimento."`,
-
-    skills: () => `[+] LINGUAGENS: Python, JavaScript, HTML5, CSS3, C, Bash
-[+] SISTEMAS:   Linux (Kali / Ubuntu), Docker, Git
-[+] DADOS & IA: NumPy, Pandas, Seaborn, Scikit-learn, DataDog`,
-
-    projetos: () => `1. <span class="highlight">Scanner de Portas em Python</span> -> Automação e análise de redes.
-2. <span class="highlight">Laboratório Linux / Kali</span>    -> Ambiente prático de pentest e defesa.
-3. <span class="highlight">Scripts de Defesa</span>           -> Automações para proteção e monitoramento.`,
-
-    scan: () => `<span class="warn">[!] Iniciando varredura rápida de integridade...</span>
-[✓] Firewall ativo e regras verificadas.
-[✓] Nenhuma porta vulnerável exposta.
-[✓] Sistema protegido.`,
-
-    crypto: () => `[🔒] PROTOCOLO: TLS 1.3 | CIFRA: AES-256-GCM
-[🔒] HASH DE INTEGRIDADE: 8f434346648f6b96df89dda901c5176b10a6d839
-[🔒] STATUS: Comunicação criptografada de ponta a ponta.`
-  };
-
-  input.addEventListener("keydown", function(e) {
-    if (e.key === "Enter") {
-      const rawCmd = input.value.trim();
-      const cmd = rawCmd.toLowerCase();
-      input.value = "";
-
-      const echo = document.createElement("div");
-      echo.className = "output-line cmd-echo";
-      echo.textContent = `root@zael85:~# ${rawCmd}`;
-      historyDiv.appendChild(echo);
-
-      if (cmd === "") {
-        // vazio
-      } else if (cmd === "clear") {
-        historyDiv.innerHTML = "";
-      } else if (cmd === "github") {
-        const msg = document.createElement("div");
-        msg.className = "output-line info";
-        msg.textContent = "Redirecionando para https://github.com...";
-        historyDiv.appendChild(msg);
-        setTimeout(() => { window.location.href = "https://github.com/Zael85"; }, 800);
-      } else if (commands[cmd]) {
-        const res = document.createElement("div");
-        res.className = "output-line";
-        res.innerHTML = commands[cmd]();
-        historyDiv.appendChild(res);
-      } else {
-        const err = document.createElement("div");
-        err.className = "output-line warn";
-        err.innerHTML = `Comando não encontrado: '${rawCmd}'. Digite <span class="highlight">help</span> para ver a lista.`;
-        historyDiv.appendChild(err);
-      }
-
-            terminalBody.scrollTop = terminalBody.scrollHeight;
+      log(`[SSH-ALERT] 6 falhas consecutivas de root vindas de ${ip}`, 'c-red');
+      setTimeout(() => log(`[THREAT-INTEL] IP ${ip} classificado como TOR Exit Node (Score: 98/100)`, 'c-yellow'), 500);
+      setTimeout(() => log(`[SOAR-ACTION] Executando: ufw deny from ${ip} to any`, 'c-cyan'), 1000);
+      setTimeout(() => {
+        log(`[BLOCKED] IP ${ip} isolado no firewall e relatório forense gerado.`, 'c-green');
+        badge.textContent = '● THREAT NEUTRALIZED';
+        badge.style.color = '#00e676';
+        badge.style.borderColor = '#00e676';
+        badge.style.background = 'rgba(0, 230, 118, 0.12)';
+      }, 1600);
     }
-  });
-</script>
 
+    function simularFIM() {
+      badge.textContent = '⚠ INTEGRITY BREACH';
+      badge.style.color = '#ffbe0b';
+      badge.style.borderColor = '#ffbe0b';
+      badge.style.background = 'rgba(255, 190, 11, 0.15)';
+
+      log(`[FIM-SHA256] Hash divergente detectado em /etc/passwd!`, 'c-yellow');
+      setTimeout(() => log(`[HASH-DIFF] Esperado: 8f94e2c... | Atual: 3a11b09...`, 'c-red'), 500);
+      setTimeout(() => log(`[SOAR-ACTION] Bloqueando sessão suspeita e restaurando snapshot íntegro...`, 'c-cyan'), 1100);
+      setTimeout(() => {
+        log(`[RESTORED] Integridade de /etc/passwd restabelecida com sucesso.`, 'c-green');
+        badge.textContent = '● SYSTEM ARMED';
+        badge.style.color = '#00e676';
+        badge.style.borderColor = '#00e676';
+        badge.style.background = 'rgba(0, 230, 118, 0.12)';
+      }, 1700);
+    }
+
+    function limparTerminal() {
+      term.innerHTML = '';
+      badge.textContent = '● SYSTEM ARMED';
+      badge.style.color = '#00e676';
+      badge.style.borderColor = '#00e676';
+      badge.style.background = 'rgba(0, 230, 118, 0.12)';
+      log('[RESET] Perímetro limpo. Todos os sensores operando normalmente.', 'c-cyan');
+    }
+  </script>
 </body>
 </html>
