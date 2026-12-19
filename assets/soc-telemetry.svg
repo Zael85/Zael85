@@ -1,4 +1,5 @@
-<svg width="800" height="190" viewBox="0 0 800 190" fill="none" xmlns="http://w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="190" viewBox="0 0 800 190" fill="none">
+ 
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="800" y2="190" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#060b14"/>
