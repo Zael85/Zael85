@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="155" viewBox="0 0 800 155" fill="none">
+  <defs>
+    <linearGradient id="cyberBg" x1="0" y1="0" x2="800" y2="155" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050912"/>
+      <stop offset="50%" stop-color="#0c182c"/>
+      <stop offset="100%" stop-color="#050912"/>
+    </linearGradient>
+    <linearGradient id="visorGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#00f0ff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0.1"/>
+    </linearGradient>
+    <pattern id="techGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="155" rx="12" fill="url(#cyberBg)"/>
+  <rect width="800" height="155" rx="12" fill="url(#techGrid)"/>
+  <rect x="1" y="1" width="798" height="153" rx="11" stroke="#00f0ff" stroke-opacity="0.28" stroke-width="1.5"/>
+
+  <path d="M12 24 V12 H24" stroke="#00e676" stroke-width="2"/>
+  <path d="M788 24 V12 H776" stroke="#00e676" stroke-width="2"/>
+  <path d="M12 131 V143 H24" stroke="#00e676" stroke-width="2"/>
+  <path d="M788 131 V143 H776" stroke="#00e676" stroke-width="2"/>
+
+  <circle cx="88" cy="74" r="52" stroke="#00f0ff" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="10 6">
+    <animateTransform attributeName="transform" type="rotate" from="0 88 74" to="360 88 74" dur="12s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="88" cy="74" r="44" stroke="#00e676" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="4 8">
+    <animateTransform attributeName="transform" type="rotate" from="360 88 74" to="0 88 74" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="2.8s" repeatCount="indefinite"/>
+
+    <rect x="47" y="62" width="5" height="18" rx="2" fill="#00f0ff" fill-opacity="0.7"/>
+    <rect x="124" y="62" width="5" height="18" rx="2" fill="#00f0ff" fill-opacity="0.7"/>
+    <line x1="88" y1="28" x2="88" y2="40" stroke="#00f0ff" stroke-width="2"/>
+    <circle cx="88" cy="25" r="3.5" fill="#00e676">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/>
+    </circle>
+
+    <rect x="53" y="40" width="70" height="52" rx="15" fill="#08101e" stroke="#00f0ff" stroke-width="2"/>
+    <rect x="61" y="50" width="54" height="26" rx="7" fill="#02050a" stroke="#00f0ff" stroke-opacity="0.35" stroke-width="1"/>
+
+    <rect x="63" y="51" width="10" height="24" rx="3" fill="url(#visorGlow)">
+      <animate attributeName="x" values="63;103;63" dur="2.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <rect x="69" y="58" width="12" height="9" rx="2.5" fill="#00f0ff">
+      <animate attributeName="height" values="9;9;1;9;9" keyTimes="0;0.46;0.5;0.54;1" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="58;58;62;58;58" keyTimes="0;0.46;0.5;0.54;1" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="95" y="58" width="12" height="9" rx="2.5" fill="#00f0ff">
+      <animate attributeName="height" values="9;9;1;9;9" keyTimes="0;0.46;0.5;0.54;1" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="58;58;62;58;58" keyTimes="0;0.46;0.5;0.54;1" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <path d="M72 98 L104 98 L96 106 L80 106 Z" fill="#00e676" fill-opacity="0.5"/>
+  </g>
+
+  <ellipse cx="88" cy="122" rx="22" ry="3.5" fill="#00f0ff" fill-opacity="0.2">
+    <animate attributeName="rx" values="22;15;22" dur="2.8s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <text x="165" y="38" fill="#00f0ff" font-family="monospace" font-size="13" font-weight="bold" letter-spacing="1.2">
+    [ AEGIS-SENTINEL AI // DEFENSE ARCHITECTURE ]
+  </text>
+  <text x="655" y="38" fill="#00e676" font-family="monospace" font-size="11.5" font-weight="bold">
+    ● CORE ACTIVE
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite"/>
+  </text>
+  <line x1="165" y1="47" x2="772" y2="47" stroke="#00f0ff" stroke-opacity="0.2" stroke-width="1"/>
+
+  <text x="165" y="70" fill="#e6f1ff" font-family="monospace" font-size="12.5">
+    "Pronto para proteger infraestruturas com detecção em tempo real,
+  </text>
+  <text x="165" y="88" fill="#e6f1ff" font-family="monospace" font-size="12.5">
+    automação de resposta a incidentes e inteligência artificial."
+  </text>
+
+  <g font-family="monospace" font-size="11" font-weight="bold">
+    <rect x="165" y="106" width="118" height="22" rx="5" fill="#00f0ff" fill-opacity="0.1" stroke="#00f0ff" stroke-opacity="0.4"/>
+    <text x="177" y="121" fill="#00f0ff">🛡️ BLUE TEAM</text>
+
+    <rect x="293" y="106" width="128" height="22" rx="5" fill="#00e676" fill-opacity="0.1" stroke="#00e676" stroke-opacity="0.4"/>
+    <text x="305" y="121" fill="#00e676">⚙️ PYTHON SOAR</text>
+
+    <rect x="431" y="106" width="122" height="22" rx="5" fill="#00f0ff" fill-opacity="0.1" stroke="#00f0ff" stroke-opacity="0.4"/>
+    <text x="443" y="121" fill="#00f0ff">🐧 LINUX EDR</text>
+
+    <rect x="563" y="106" width="125" height="22" rx="5" fill="#ffbe0b" fill-opacity="0.1" stroke="#ffbe0b" stroke-opacity="0.4"/>
+    <text x="575" y="121" fill="#ffbe0b">🤖 AI COPILOT</text>
+  </g>
+</svg>
