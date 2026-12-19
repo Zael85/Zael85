@@ -50,9 +50,6 @@ Atualmente, dedico meu tempo a desenvolver motores de correlação de logs, moni
 * 🔐 **[SSH Bruteforce Detector](https://github.com/Zael85/ssh-bruteforce-detector)** — Monitoramento contínuo de tentativas de invasão via SSH com consulta de reputação de IP e resposta ativa.
 * 📁 **[Linux File Integrity Monitor (FIM)](https://github.com/Zael85/linux-integrity-monitor)** — Vigilância de arquivos críticos do sistema usando hashes SHA-256 e auditoria estruturada em JSON.
 
-- 🔐 Focado em Cibersegurança, Redes, Desenvolvimento IA, Linux, Python, JavaScript
-- 🛡️ Evoluindo todos os dias, mantendo a segurança a cada segundo. Eu faço acontecer!
-
 ---
 
 <!-- 3. ARSENAL & SKILLS -->
