@@ -41,10 +41,10 @@ Trabalho com infraestrutura de TI, redes e desenvolvimento de ferramentas de seg
 
 ## Projetos em Destaque
 
-* 🛡️**[QUANTUM XDR ($QXDR)](https://github.com)** — Suíte desktop em Python e Flask que reúne verificação de integridade (`SHA-512`), análise de rede, bloqueio automatizado via firewall (`netsh`/`ufw`), escudo de processos/DNS e cofre local offline.
-* ⚙️**[Linux SOAR Engine](https://github.com)** — Motor em Python puro que cruza alertas de SSH e integridade de arquivos, bloqueia IPs maliciosos no UFW automaticamente e gera relatórios forenses.
-* 🔐**[SSH Bruteforce Detector](https://github.com)** — Monitoramento contínuo de tentativas de invasão via SSH com consulta de reputação de IP e resposta ativa.
-* 📁**[Linux File Integrity Monitor (FIM)](https://github.com)** — Vigilância de arquivos críticos do sistema usando hashes SHA-256 e auditoria estruturada em JSON.
+* 🛡️ **[QUANTUM XDR ($QXDR)](https://github.com)** — Suíte desktop em Python e Flask que reúne verificação de integridade (`SHA-512`), análise de rede, bloqueio automatizado via firewall (`netsh`/`ufw`), escudo de processos/DNS e cofre local offline.
+* ⚙️ **[Linux SOAR Engine](https://github.com)** — Motor em Python puro que cruza alertas de SSH e integridade de arquivos, bloqueia IPs maliciosos no UFW automaticamente e gera relatórios forenses.
+* 🔐 **[SSH Bruteforce Detector](https://github.com)** — Monitoramento contínuo de tentativas de invasão via SSH com consulta de reputação de IP e resposta ativa.
+* 📁 **[Linux File Integrity Monitor (FIM)](https://github.com)** — Vigilância de arquivos críticos do sistema usando hashes SHA-256 e auditoria estruturada em JSON.
 
 </details>
 
@@ -55,13 +55,6 @@ Trabalho com infraestrutura de TI, redes e desenvolvimento de ferramentas de seg
 
 Trabalho com infraestrutura de TI, redes e desenvolvimento de ferramentas de segurança em Python para Linux e Windows. Meu foco é construir soluções práticas de monitoramento de integridade, análise de logs e resposta automatizada em firewall.
 Atualmente, dedico meu tempo a desenvolver motores de correlação de logs, monitoramento de integridade e interfaces de resposta a incidentes (SOAR/XDR). Meu objetivo é atuar na linha de frente de operações de segurança (SOC), contribuindo com disciplina, código limpo e vontade real de resolver problemas.
-
-## Projetos em Destaque
-
-* 🛡️ **[Quantum-XDR(EDR/SOAR](https://github.com/Zael85/quantum-xdr)** — Suíte híbrida de defesa com painel web em Flask, simulação de ataques ao vivo, isolamento de rede e assistente Copiloto integrado.
-* ⚙️ **[Linux SOAR Engine](https://github.com/Zael85/linux-soar-engine)** — Motor em Python puro que cruza alertas de SSH e integridade de arquivos, bloqueia IPs maliciosos no UFW automaticamente e gera relatórios forenses.
-* 🔐 **[SSH Bruteforce Detector](https://github.com/Zael85/ssh-bruteforce-detector)** — Monitoramento contínuo de tentativas de invasão via SSH com consulta de reputação de IP e resposta ativa.
-* 📁 **[Linux File Integrity Monitor (FIM)](https://github.com/Zael85/linux-integrity-monitor)** — Vigilância de arquivos críticos do sistema usando hashes SHA-256 e auditoria estruturada em JSON.
 
 ---
 
