@@ -41,18 +41,10 @@ Trabalho com infraestrutura de TI, redes e desenvolvimento de ferramentas de seg
 
 ## Projetos em Destaque
 
-* **[QUANTUM XDR ($QXDR)](https://github.com)** — Suíte desktop em Python e Flask que reúne verificação de integridade (`SHA-512`), análise de rede, bloqueio automatizado via firewall (`netsh`/`ufw`), escudo de processos/DNS e cofre local offline.
-* **[Linux SOAR Engine](https://github.com)** — Motor em Python puro que cruza alertas de SSH e integridade de arquivos, bloqueia IPs maliciosos no UFW automaticamente e gera relatórios forenses.
-* **[SSH Bruteforce Detector](https://github.com)** — Monitoramento contínuo de tentativas de invasão via SSH com consulta de reputação de IP e resposta ativa.
-* **[Linux File Integrity Monitor (FIM)](https://github.com)** — Vigilância de arquivos críticos do sistema usando hashes SHA-256 e auditoria estruturada em JSON.
-
-
-### Featured Projects
-
-* 🛡️  **[QUANTUM XDR](https://github.com/Zael85/quantum-xdr)** — Hybrid defense suite featuring a Flask web dashboard, live attack simulation, network isolation, and an integrated AI Copilot.
-* ⚙️ **[Linux SOAR Engine](https://github.com/Zael85/linux-soar-engine)** — Pure Python engine that correlates SSH and file integrity alerts, automatically blocks malicious IPs via UFW, and generates forensic reports.
-* 🔐 **[SSH Bruteforce Detector](https://github.com/Zael85/ssh-bruteforce-detector)** — Continuous monitoring of SSH intrusion attempts with IP reputation lookup and active response.
-* 📁 **[Linux File Integrity Monitor (FIM)](https://github.com/Zael85/linux-integrity-monitor)** — Critical system file surveillance using SHA-256 hashes and structured JSON auditing.
+* 🛡️**[QUANTUM XDR ($QXDR)](https://github.com)** — Suíte desktop em Python e Flask que reúne verificação de integridade (`SHA-512`), análise de rede, bloqueio automatizado via firewall (`netsh`/`ufw`), escudo de processos/DNS e cofre local offline.
+* ⚙️**[Linux SOAR Engine](https://github.com)** — Motor em Python puro que cruza alertas de SSH e integridade de arquivos, bloqueia IPs maliciosos no UFW automaticamente e gera relatórios forenses.
+* 🔐**[SSH Bruteforce Detector](https://github.com)** — Monitoramento contínuo de tentativas de invasão via SSH com consulta de reputação de IP e resposta ativa.
+* 📁**[Linux File Integrity Monitor (FIM)](https://github.com)** — Vigilância de arquivos críticos do sistema usando hashes SHA-256 e auditoria estruturada em JSON.
 
 </details>
 
