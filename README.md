@@ -95,5 +95,5 @@ Atualmente, dedico meu tempo a desenvolver motores de correlação de logs, moni
 
 </div>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Zael85/Zael85/main/assets/ai-guardian.svg" alt="NEXGUARD-SENTINEL AI Telemetry" />
+  <img src="https://raw.githubusercontent.com/Zael85/Zael85/main/assets/ai-guardian.svg" alt="QUANTUM-XDR-AI Telemetry" />
 </p>
