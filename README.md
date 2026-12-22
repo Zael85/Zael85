@@ -25,9 +25,9 @@ Busco minha primeira oportunidade na área de Segurança da Informação (SOC / 
 
 ### Projetos Laboratório Blue Team
 * **[QUANTUM XDR ($QXDR)](https://github.com)** — Suíte de segurança desktop em Python e Flask que reúne verificação de integridade (SHA-512), inspeção de rede, bloqueio automático no firewall (netsh / ufw), proteção de processos/DNS e cofre local offline.
-* **[Linux SOAR Engine](https://github.com)** — Motor em Python puro que cruza alertas de SSH e integridade de arquivos, bloqueia IPs maliciosos automaticamente via UFW e gera relatórios forenses em JSON.
-* **[SSH Bruteforce Detector](https://github.com)** —  Monitoramento contínuo de tentativas de intrusão via SSH com consulta de origem do IP e geração de resposta ativa
-* **[Linux File Integrity Monitor (FIM)](https://github.com)** — Monitoramento de alterações em arquivos críticos do sistema Linux usando hashes SHA-256 e auditoria estruturada em JSON.
+* **[Linux SOAR Engine](https://github.com/Zael85/linux-soar-engine)** — Motor em Python puro que cruza alertas de SSH e integridade de arquivos, bloqueia IPs maliciosos automaticamente via UFW e gera relatórios forenses em JSON.
+* **[SSH Bruteforce Detector](https://github.com/Zael85/ssh-bruteforce-detector)** —  Monitoramento contínuo de tentativas de intrusão via SSH com consulta de origem do IP e geração de resposta ativa
+* **[Linux File Integrity Monitor (FIM)](https://github.com/Zael85/linux-integrity-monitor)** — Monitoramento de alterações em arquivos críticos do sistema Linux usando hashes SHA-256 e auditoria estruturada em JSON.
 
 
 </details>
