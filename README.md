@@ -19,12 +19,6 @@
 
 ### About Me
 
-<details>
-<summary>🇺🇸 English Version (Click to expand)</summary>
-
-### About Me
-I work with IT infrastructure, networks, and Python security tooling for Linux and Windows. My focus is building practical software for file integrity monitoring, log analysis, and automated firewall response.
-
 ### Featured Projects
 * **[QUANTUM XDR ($QXDR)](https://github.com)** — Desktop security suite in Python and Flask combining SHA-512 file integrity, network inspection, automated firewall blocking (`netsh`/`ufw`), process/DNS shield, and an offline local vault.
 * **[Linux SOAR Engine](https://github.com)** — Pure Python engine that correlates SSH and file integrity alerts, automatically blocks malicious IPs via UFW, and generates forensic reports.
@@ -35,16 +29,36 @@ I work with IT infrastructure, networks, and Python security tooling for Linux a
 
 ---
 
-## Sobre mim
+### Olá, eu sou o Izael 👋
 
-Trabalho com infraestrutura de TI, redes e desenvolvimento de ferramentas de segurança em **Python** para Linux e Windows. Meu foco é construir soluções práticas de monitoramento de integridade, análise de logs e resposta automatizada em firewall.
+Estudante de Cibersegurança com foco em **Blue Team, Defesa de Redes e Linux**. Venho construindo ferramentas em Python para praticar análise de logs, detecção de intrusão e automação de resposta a incidentes.
+
+Busco minha primeira oportunidade na área de Segurança da Informação (SOC / Suporte / Redes) para aplicar esses conhecimentos em ambientes reais.
+
+---
+
+### Projetos em Destaque (Laboratório Blue Team)
+
+Criei três ferramentas em Python puro que funcionam de forma integrada para simular o monitoramento e a defesa de um servidor Linux:
+
+* **[Linux File Integrity Monitor (FIM)](https://github.com/Zael85/linux-integrity-monitor):** Monitora alterações em arquivos críticos do sistema comparando hashes SHA-256 e registra eventos em JSON.
+* **[SSH Bruteforce Detector](https://github.com/Zael85/ssh-bruteforce-detector):** Lê logs de autenticação (`/var/log/auth.log`), identifica tentativas de força bruta via Regex, consulta a origem do IP e gera comandos de bloqueio.
+* **[Linux SOAR Engine](https://github.com/Zael85/linux-soar-engine):** Cruza os alertas gerados pelos dois monitores acima, aplica bloqueios automáticos no firewall (`UFW`), salva evidências forenses e envia alertas no Discord.
+
+---
+
+### Ferramentas e Tecnologias
+
+* **Sistemas & Redes:** Linux (Ubuntu/Kali), SSH, UFW, Análise de Logs, TCP/IP
+* **Automação & Código:** Python, Bash, JSON, Regex, Git
+
 
 ## Projetos em Destaque
 
-* 🛡️ **[QUANTUM XDR ($QXDR)](https://github.com)** — Suíte desktop em Python e Flask que reúne verificação de integridade (`SHA-512`), análise de rede, bloqueio automatizado via firewall (`netsh`/`ufw`), escudo de processos/DNS e cofre local offline.
-* ⚙️ **[Linux SOAR Engine](https://github.com)** — Motor em Python puro que cruza alertas de SSH e integridade de arquivos, bloqueia IPs maliciosos no UFW automaticamente e gera relatórios forenses.
-* 🔐 **[SSH Bruteforce Detector](https://github.com)** — Monitoramento contínuo de tentativas de invasão via SSH com consulta de reputação de IP e resposta ativa.
-* 📁 **[Linux File Integrity Monitor (FIM)](https://github.com)** — Vigilância de arquivos críticos do sistema usando hashes SHA-256 e auditoria estruturada em JSON.
+ **[QUANTUM XDR ($QXDR)](https://github.com)** — Suíte desktop em Python e Flask que reúne verificação de integridade (`SHA-512`), análise de rede, bloqueio automatizado via firewall (`netsh`/`ufw`), escudo de processos/DNS e cofre local offline.
+ **[Linux SOAR Engine](https://github.com)** — Motor em Python puro que cruza alertas de SSH e integridade de arquivos, bloqueia IPs maliciosos no UFW automaticamente e gera relatórios forenses.
+ **[SSH Bruteforce Detector](https://github.com)** — Monitoramento contínuo de tentativas de invasão via SSH com consulta de reputação de IP e resposta ativa.
+ **[Linux File Integrity Monitor (FIM)](https://github.com)** — Vigilância de arquivos críticos do sistema usando hashes SHA-256 e auditoria estruturada em JSON.
 
 </details>
 
