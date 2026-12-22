@@ -17,7 +17,12 @@
   <img src="https://raw.githubusercontent.com/Zael85/Zael85/main/assets/soc-telemetry.svg" alt="QUANTUM-XDR Telemetry" />
 </p>
 
-### About Me
+### Olá, eu sou o Izael 👋
+
+Estudante de Cibersegurança com foco em **Blue Team, Defesa de Redes e Linux**. Venho construindo ferramentas em Python para praticar análise de logs, detecção de intrusão e automação de resposta a incidentes.
+
+Busco minha primeira oportunidade na área de Segurança da Informação (SOC / Suporte / Redes) para aplicar esses conhecimentos em ambientes reais.
+
 
 ### Featured Projects
 * **[QUANTUM XDR ($QXDR)](https://github.com)** — Desktop security suite in Python and Flask combining SHA-512 file integrity, network inspection, automated firewall blocking (`netsh`/`ufw`), process/DNS shield, and an offline local vault.
@@ -26,14 +31,6 @@
 * **[Linux File Integrity Monitor (FIM)](https://github.com)** — Critical system file surveillance using SHA-256 hashes and structured JSON auditing.
 
 </details>
-
----
-
-### Olá, eu sou o Izael 👋
-
-Estudante de Cibersegurança com foco em **Blue Team, Defesa de Redes e Linux**. Venho construindo ferramentas em Python para praticar análise de logs, detecção de intrusão e automação de resposta a incidentes.
-
-Busco minha primeira oportunidade na área de Segurança da Informação (SOC / Suporte / Redes) para aplicar esses conhecimentos em ambientes reais.
 
 ---
 
@@ -61,14 +58,6 @@ Criei três ferramentas em Python puro que funcionam de forma integrada para sim
  **[Linux File Integrity Monitor (FIM)](https://github.com)** — Vigilância de arquivos críticos do sistema usando hashes SHA-256 e auditoria estruturada em JSON.
 
 </details>
-
----
-
-<!-- 2. SOBRE MIM -->
-## Sobre mim 
-
-Trabalho com infraestrutura de TI, redes e desenvolvimento de ferramentas de segurança em Python para Linux e Windows. Meu foco é construir soluções práticas de monitoramento de integridade, análise de logs e resposta automatizada em firewall.
-Atualmente, dedico meu tempo a desenvolver motores de correlação de logs, monitoramento de integridade e interfaces de resposta a incidentes (SOAR/XDR). Meu objetivo é atuar na linha de frente de operações de segurança (SOC), contribuindo com disciplina, código limpo e vontade real de resolver problemas.
 
 ---
 
