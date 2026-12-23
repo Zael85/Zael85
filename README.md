@@ -7,10 +7,6 @@
   <img src="./assets/subtitle-pulse.svg" alt="Cibersegurança | Desenvolvimento | Linux" width="100%"/>
 </div>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Zael85/Zael85/main/assets/soc-telemetry.svg" alt="QUANTUM-XDR Telemetry" />
-</p>
-
 ### Olá, eu sou o Izael 👋
 
 Estudante de Cibersegurança com foco em Blue Team, Defesa de Redes e Linux. Venho construindo ferramentas em Python para praticar análise de logs, detecção de intrusão e automação de resposta a incidentes.
