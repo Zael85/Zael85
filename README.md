@@ -34,16 +34,6 @@ Busco minha primeira oportunidade na área de Segurança da Informação (SOC / 
 
 ---
 
-### Projetos em Destaque (Laboratório Blue Team)
-
-Criei três ferramentas em Python puro que funcionam de forma integrada para simular o monitoramento e a defesa de um servidor Linux:
-
-* **[Linux File Integrity Monitor (FIM)](https://github.com/Zael85/linux-integrity-monitor):** Monitora alterações em arquivos críticos do sistema comparando hashes SHA-256 e registra eventos em JSON.
-* **[SSH Bruteforce Detector](https://github.com/Zael85/ssh-bruteforce-detector):** Lê logs de autenticação (`/var/log/auth.log`), identifica tentativas de força bruta via Regex, consulta a origem do IP e gera comandos de bloqueio.
-* **[Linux SOAR Engine](https://github.com/Zael85/linux-soar-engine):** Cruza os alertas gerados pelos dois monitores acima, aplica bloqueios automáticos no firewall (`UFW`), salva evidências forenses e envia alertas no Discord.
-
----
-
 ### Ferramentas e Tecnologias
 
 * **Sistemas & Redes:** Linux (Ubuntu/Kali), SSH, UFW, Análise de Logs, TCP/IP
