@@ -20,13 +20,6 @@ Busco minha primeira oportunidade na área de Segurança da Informação (SOC / 
 
 ---
 
-### Ferramentas e Tecnologias
-
-* **Sistemas & Redes:** Linux (Ubuntu/Kali), SSH, UFW, Análise de Logs, TCP/IP
-* **Automação & Código:** Python, Bash, JSON, Regex, Git
-
----
-
 <!-- 3. ARSENAL & SKILLS -->
 ## Arsenal & Skills
 
