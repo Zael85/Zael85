@@ -20,7 +20,6 @@
 ### Olá, eu sou o Izael 👋
 
 Estudante de Cibersegurança com foco em Blue Team, Defesa de Redes e Linux. Venho construindo ferramentas em Python para praticar análise de logs, detecção de intrusão e automação de resposta a incidentes.
-
 Busco minha primeira oportunidade na área de Segurança da Informação (SOC / Suporte / Redes) para aplicar esses conhecimentos em ambientes reais.
 
 ### Projetos Laboratório Blue Team
