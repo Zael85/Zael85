@@ -8,12 +8,6 @@
 </div>
 
 <p align="center">
-  <a href="https://zael85.github.io/Zael85/">
-      <img src="https://img.shields.io/badge/LIVE_SOC_SIMULATOR-TESTAR_AGORA-00f0ff?style=for-the-badge&labelColor=060b14" alt= " />
-</a>
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/Zael85/Zael85/main/assets/soc-telemetry.svg" alt="QUANTUM-XDR Telemetry" />
 </p>
 
